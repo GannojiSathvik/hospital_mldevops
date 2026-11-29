@@ -1,7 +1,7 @@
 {
   "model_name": "CalibratedLogisticRegression",
   "model_version": "1.0.0",
-  "trained_at": "2026-10-06T11:12:48.556083+00:00",
+  "trained_at": "2026-11-29T09:50:50.017725+00:00",
   "feature_columns": [
     "age",
     "gender",
@@ -52,6 +52,6 @@
   },
   "calibration": "isotonic",
   "n_train_rows": 4800,
-  "mlflow_run_id": "acb5c1af7d4244fb88f39f5df3599a49",
-  "mlflow_model_uri": "models:/m-b0ff67a800b5434da21715ab1791ee88"
+  "mlflow_run_id": "ab9cfa9e9a9c40c2a84f4978fc61b3ec",
+  "mlflow_model_uri": "models:/m-f34b835b590d4f70963c94623c8ad993"
 }
